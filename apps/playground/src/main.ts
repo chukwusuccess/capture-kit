@@ -7,11 +7,11 @@ let capture: Capture | undefined;
 
 const jsonEl = document.getElementById("json")!;
 const buttons = {
-  run: document.getElementById("run")!,
-  json: document.getElementById("dl-json")!,
-  sketch: document.getElementById("dl-sketch")!,
-  svg: document.getElementById("dl-svg")!,
-} as const;
+  run: document.getElementById("run") as HTMLButtonElement,
+  json: document.getElementById("dl-json") as HTMLButtonElement,
+  sketch: document.getElementById("dl-sketch") as HTMLButtonElement,
+  svg: document.getElementById("dl-svg") as HTMLButtonElement,
+};
 
 buttons.run.addEventListener("click", async () => {
   capture = await serializeDocument(document);

@@ -1,6 +1,5 @@
 import {
   createEmptyCapture,
-  MODEL_VERSION,
   type Asset,
   type Box,
   type Capture,
